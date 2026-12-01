@@ -107,3 +107,4 @@ video
 
 # site artwork lives here; not a packaging dir
 !graphics/parts/
+agents.md
