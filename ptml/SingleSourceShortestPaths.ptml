@@ -34,7 +34,7 @@
                     </summary>
 
                     <p>
-                    A shortest path (if it exists)
+                    A <a href="https://gcallah.github.io/Algocynfas/shortestPaths.html">shortest path</a> (if it exists)
                     can always be achieved cycle free:
                     </p>
                     <ul>
